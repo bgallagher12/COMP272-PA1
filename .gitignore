@@ -27,3 +27,7 @@ Thumbs.db
 *.log
 *.hprof
 /ml-latest-small/
+
+# Python virtual environment
+.venv/
+__pycache__/
