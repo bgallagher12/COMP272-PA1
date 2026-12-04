@@ -31,3 +31,6 @@ Thumbs.db
 # Python virtual environment
 .venv/
 __pycache__/
+
+# Regenerated benchmark outputs
+/reproduced/
